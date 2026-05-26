@@ -1,0 +1,206 @@
+<!-- protoss.html -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>StarCraft Universe</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <h1> The Protoss </h1>
+
+    <!-- Navigation -->
+    
+    <nav>
+    <a href="index.html"> Home </a> | 
+    <a href="terran.html"> Terran </a> |
+    <a href="zerg.html"> Zerg </a> |
+    <a href="xel-naga.html"> Xel-Naga </a> |
+    <a href="event%20story.html"> History </a> |
+    <a href="about.html"> About </a>
+    </nav>
+
+<!-- CHANGING PHOTO CARD -->
+
+<div class="slideshow-card">
+
+    <div class="slideshow-container">
+
+        <img src="Images_2_Protoss/image.jpg"
+             class="slide active"
+             style="
+             width:100%;
+             height:500px;
+             object-fit:cover;
+             object-position:center center;
+             display:block;
+             margin:auto;
+             ">
+
+        <img src="Images_2_Protoss/image1.jpg"
+             class="slide"
+             style="
+             width:100%;
+             height:500px;
+             object-fit:cover;
+             object-position:center center;
+             display:block;
+             margin:auto;
+             ">
+
+        <img src="Images_2_Protoss/image2.jpg"
+             class="slide"
+             style="
+             width:100%;
+             height:500px;
+             object-fit:cover;
+             object-position:center center;
+             display:block;
+             margin:auto;
+             ">
+
+        <img src="Images_2_Protoss/image3.jpg"
+             class="slide"
+             style="
+             width:100%;
+             height:500px;
+             object-fit:cover;
+             object-position:center center;
+             display:block;
+             margin:auto;
+             ">
+        
+        <img src="Images_2_Protoss/image4.jpg"
+             class="slide"
+             style="
+             width:100%;
+             height:500px;
+             object-fit:cover;
+             object-position:center center;
+             display:block;
+             margin:auto;
+             ">
+    </div>
+
+</div>
+
+    <!-- SCRIPT -->
+
+    <script>
+
+        let slides = document.querySelectorAll(".slide");
+        let currentSlide = 0;
+
+        setInterval(() => {
+
+            slides[currentSlide].classList.remove("active");
+
+            currentSlide++;
+
+            if (currentSlide >= slides.length) {
+                currentSlide = 0;
+            }
+
+            slides[currentSlide].classList.add("active");
+
+        }, 5000);
+
+    </script>
+
+    <!-- Story -->
+
+    <div class="story">
+
+        <p> The Protoss are a highly advanced and ancient race also created by the Xel'Naga. They value honor, discipline, and psionic (psychic) abilities.They once lived in unity but were later divided into factions like the Khalai and Dark Templar due to ideological differences. Despite this, they remain one of the most powerful civilizations in the galaxy.The Protoss often see themselves as protectors, but their strict beliefs sometimes lead to conflict with other races. </p>
+    
+    </div>
+
+    <!-- FIXED CARDS -->
+
+    <h1> Hero Gallery </h1>
+
+    <div class="race-gallery">
+
+        <!-- Hero -->
+
+        <div class="card">
+
+            <img src="Images_2_Protoss/StarCraft_Protoss_Zeratul.jpg">
+
+            <h3> Zeratul </h3>
+
+            <p>
+                A mysterious Dark Templar warrior who discovers hidden truths about the Xel’Naga and tries to prevent galactic extinction.
+            </p>
+
+        </div>
+
+        <!-- Hero -->
+
+        <div class="card">
+
+            <img src="Images_2_Protoss/StarCraft_Protoss_Tassadar.jpg">
+
+            <h3> Tassadar </h3>
+
+            <p>
+                A legendary High Templar who sacrificed himself to destroy the original Zerg Overmind, saving Protoss civilization.
+            </p>
+    
+        </div>
+
+        <!-- Hero -->
+
+        <div class="card">
+
+            <img src="Images_2_Protoss/StarCraft_Protoss_Artanis.jpg">
+
+            <h3> Artanis </h3>
+             
+            <p>
+                A legendary High Templar who sacrificed himself to destroy the original Zerg Overmind, saving Protoss civilization.
+            </p>
+
+        </div>
+
+        <!-- Hero -->
+
+        <div class="card">
+
+            <img src="Images_2_Protoss/StarCraft_Protoss_Fenix.jpg">
+
+            <h3> Fenix </h3>
+
+            <p>
+                A noble Protoss warrior who dies multiple times but continues to fight for his people, later reborn as a Dragoon.
+            </p>
+
+        </div>
+
+    </div>
+
+    <br><br>
+  
+   <!-- BACK TO TOP -->
+
+    <a href="#top" class="button">Back to Top</a>
+ 
+</body>
+
+<footer>
+
+    <h3><b>Enjoy</b></h3>
+
+    <h4>Created by Leo Michael Miranda</h4>
+
+</footer>
+
+</html>

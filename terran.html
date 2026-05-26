@@ -1,0 +1,206 @@
+<!-- terran.html -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>StarCraft Universe</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+
+<body>
+
+    <h1> The Terrans Dominions </h1>
+
+    <!-- Navigation -->
+    
+    <nav>
+    <a href="index.html"> Home </a> | 
+    <a href="protoss.html"> Protoss </a> |
+    <a href="zerg.html"> Zerg </a> |
+    <a href="xel-naga.html"> Xel-Naga </a> |
+    <a href="event%20story.html"> History </a> |
+    <a href="about.html"> About </a>
+    </nav>
+
+<!-- CHANGING PHOTO CARD -->
+
+<div class="slideshow-card">
+
+    <div class="slideshow-container">
+
+        <img src="Images_1_Terran/image.jpg"
+             class="slide active"
+             style="
+             width:100%;
+             height:500px;
+             object-fit:cover;
+             object-position:center center;
+             display:block;
+             margin:auto;
+             ">
+
+        <img src="Images_1_Terran/image1.jpg"
+             class="slide"
+             style="
+             width:100%;
+             height:500px;
+             object-fit:cover;
+             object-position:center center;
+             display:block;
+             margin:auto;
+             ">
+
+        <img src="Images_1_Terran/image2.jpg"
+             class="slide"
+             style="
+             width:100%;
+             height:500px;
+             object-fit:cover;
+             object-position:center center;
+             display:block;
+             margin:auto;
+             ">
+
+        <img src="Images_1_Terran/image3.jpg"
+             class="slide"
+             style="
+             width:100%;
+             height:500px;
+             object-fit:cover;
+             object-position:center center;
+             display:block;
+             margin:auto;
+             ">
+        
+        <img src="Images_1_Terran/image4.jpg"
+             class="slide"
+             style="
+             width:100%;
+             height:500px;
+             object-fit:cover;
+             object-position:center center;
+             display:block;
+             margin:auto;
+             ">
+    </div>
+
+</div>
+
+    <!-- SCRIPT -->
+
+    <script>
+
+        let slides = document.querySelectorAll(".slide");
+        let currentSlide = 0;
+
+        setInterval(() => {
+
+            slides[currentSlide].classList.remove("active");
+
+            currentSlide++;
+
+            if (currentSlide >= slides.length) {
+                currentSlide = 0;
+            }
+
+            slides[currentSlide].classList.add("active");
+
+        }, 5000);
+
+    </script>
+
+    <!-- Story -->
+
+    <div class="story">
+
+        <p> The Terrans are humans who were originally prisoners and colonists sent into space by Earth’s governments. After being lost in a distant part of the galaxy called the Koprulu Sector, they formed new colonies and governments.Over time, the Terrans became divided into factions such as the Terran Dominion, rebels, and mercenary groups. Despite their lack of advanced alien powers, they survive through strong military technology, adaptability, and determination. </p>
+    
+    </div>
+
+    <!-- FIXED CARDS -->
+
+    <h1> Hero Gallery </h1>
+
+    <div class="race-gallery">
+
+        <!-- Hero -->
+
+        <div class="card">
+
+            <img src="Images_1_Terran/StarCraft_Terran_JimRaynor.jpg">
+
+            <h3> Jim Raynor </h3>
+
+            <p>
+                Jim Raynor is one of the greatest Terran heroes in StarCraft. He is a former marshal and rebel commander known for his courage, loyalty, and strong sense of justice.
+            </p>
+
+        </div>
+
+        <!-- Hero -->
+
+        <div class="card">
+
+            <img src="Images_1_Terran/StarCraft_Terran_ArcturusMengks.jpg">
+
+            <h3> Arcturus Mengsk </h3>
+
+            <p>
+                Arcturus Mengsk is the ruthless emperor of the Terran Dominion. He is intelligent, ambitious, and willing to sacrifice anything for power.
+            </p>
+    
+        </div>
+
+        <!-- Hero -->
+
+        <div class="card">
+
+            <img src="Images_1_Terran/StarCraft_Terran_KerriganGhost.jpg">
+
+            <h3> Sarah Kerrigan</h3>
+             
+            <p>
+                Sarah Kerrigan  was once the strongest Terran Ghost psychic assassin. She possessed powerful psionic abilities and exceptional combat skills.
+            </p>
+
+        </div>
+
+        <!-- Hero -->
+
+        <div class="card">
+
+            <img src="Images_1_Terran/StarCraft_Terran_TychusFindlay.jpg">
+
+            <h3> Tychus Findlay </h3>
+
+            <p>
+                Tychus Findlay is a heavily armored Terran marine and former partner of Jim Raynor. He is known for his humor, toughness, and heavy weapons.
+            </p>
+
+        </div>
+
+    </div>
+
+    <br><br>
+  
+   <!-- BACK TO TOP -->
+
+    <a href="#top" class="button">Back to Top</a>
+ 
+</body>
+
+<footer>
+
+    <h3><b>Enjoy</b></h3>
+
+    <h4>Created by Leo Michael Miranda</h4>
+
+</footer>
+
+</html>
